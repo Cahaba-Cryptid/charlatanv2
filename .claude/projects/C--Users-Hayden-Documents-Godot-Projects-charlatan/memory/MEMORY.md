@@ -1,0 +1,1 @@
+- [Platform Target](user_platform.md) — 2D game, Steam Deck is the baseline performance target
