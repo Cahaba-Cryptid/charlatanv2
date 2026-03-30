@@ -10,7 +10,8 @@ signal level_changed(new_level: int)
 
 ## Points required to reach each level. Index = level (0-based).
 ## e.g. [0, 10, 30, 60, 100] means level 0 at 0pts, level 1 at 10pts, etc.
-@export var thresholds: Array[int] = [0, 10, 30, 60, 100]
+## No defaults — each owner (Enfeld, divination sets, relics) must define its own.
+@export var thresholds: Array[int] = []
 
 ## Current bond level (derived from points vs thresholds).
 var level: int:

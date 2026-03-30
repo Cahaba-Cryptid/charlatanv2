@@ -24,7 +24,7 @@
 
 | Field | Value |
 |---|---|
-| **Working Title** | The Charlatan |
+| **Working Title** | Charlatan |
 | **Genre** | Dice / Card RPG, Roguelite |
 | **Setting** | American Midwest & East, 1893 — months before the Chicago World's Fair |
 | **Platform** | TBD |

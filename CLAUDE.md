@@ -106,6 +106,21 @@ One-on-one (persistent Skepticism across turns) and Crowd (per-roll, self-contai
 ### Save/Persistence Strategy
 Roguelite with run state, meta-progression (skip unlock after first clear), and narrative flags. Decide whether `RunData` is a serializable Resource tree or dictionary-based save file. Every game-state Resource must be designed with serialization in mind from day one.
 
+### Doom Economy — Needs Design Pass
+Doom should be an open system that many things can interact with, not a one-way Enfeld punishment ratchet. Known recovery sources to design:
+- **Cards** — a playable card that reduces doom during encounters
+- **Items** — rare purchasable items that reduce doom (costly)
+- **Blind Faith payment** — spend a large amount between encounters to push doom back
+- **Gun bullet slot** — sacrifice a max bullet to reduce doom (permanent, irreversible)
+- **Boon sacrifice, bond regression** — other potential costs for doom recovery
+
+Doom can also be *increased* by systems beyond tithe failure: pacts with entities, destroying artifacts, narrative events, etc.
+
+Implementation needs:
+- Source tracking on `DoomData.advance()` / `reduce()` — so UI can display *why* doom changed
+- Between-encounter doom interaction flow (no scene/phase exists for this yet)
+- Balance pass: how much total doom recovery is available per run
+
 ### Open GDD Questions That Block Implementation
 These GDD open questions must be resolved before building the systems they affect:
 - **Map structure** (linear/branching/open) — blocks scene management architecture
